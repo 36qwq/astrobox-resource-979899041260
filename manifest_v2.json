@@ -1,0 +1,36 @@
+{
+  "item": {
+    "id": "979899041260",
+    "restype": "watchface",
+    "name": "3d午夜披萨屋",
+    "description": "小米手环原生3d恐怖游戏，目前仅支持9Pro，3.1.191版本\n付费游戏3r\n玩法为搜集类游戏，玩家需要搜集地图上的积木，然后逃离，一共五个关卡，第一关没有任何怪，后面会增多，最多有3只，每个的机制都不同，此游戏属于是微恐高难度游戏，后续还会继续更新。\n交流群:1135442901",
+    "preview": [
+      "media/1000097022.png",
+      "media/1000097018.png",
+      "media/1000097017.png",
+      "media/1000097024.png"
+    ],
+    "icon": "media/1000097049.png",
+    "cover": "media/1000097066.webp",
+    "author": [
+      {
+        "name": "36qwq",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/RayEngine-N67-0.9.76-Stage1.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "nsfw": {
+      "reason": "恐怖元素"
+    },
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
